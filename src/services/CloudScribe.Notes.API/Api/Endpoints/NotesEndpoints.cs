@@ -12,7 +12,6 @@ public static class NotesEndpoints
     {
         var group = app.MapGroup("/api/notes")
             .WithTags("Notes")
-            .WithOpenApi()
             .RequireAuthorization();
 
         group.MapGet("",

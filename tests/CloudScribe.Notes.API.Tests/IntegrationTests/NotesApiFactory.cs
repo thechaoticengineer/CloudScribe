@@ -13,8 +13,7 @@ namespace CloudScribe.Notes.API.Tests.IntegrationTests;
 
 public class NotesApiFactory : WebApplicationFactory<AssemblyMarker>
 {
-    private readonly PostgreSqlContainer _dbContainer = new PostgreSqlBuilder()
-        .WithImage("postgres:16-alpine")
+    private readonly PostgreSqlContainer _dbContainer = new PostgreSqlBuilder("postgres:16-alpine")
         .WithDatabase("cloudscribe_test")
         .WithPortBinding(5432, true)
         .WithUsername("postgres")

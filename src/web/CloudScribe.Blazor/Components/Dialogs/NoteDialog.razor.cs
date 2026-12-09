@@ -18,9 +18,9 @@ public partial class NoteDialog : ComponentBase
 
     private void Cancel() => MudDialog.Cancel();
 
-    private void Submit()
+    private async Task SubmitAsync()
     {
-        if (_editContext.Validate())
+        if (await _editContext.ValidateAsync())
         {
             MudDialog.Close(DialogResult.Ok(Model));
         }

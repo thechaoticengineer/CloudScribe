@@ -17,7 +17,7 @@ CloudScribe is designed as a production-like test environment showcasing contain
 
 ### Technology Stack
 
-- **.NET 9.0** - Application runtime
+- **.NET 11.0** - Application runtime
 - **Blazor Server** - Interactive web UI
 - **Entity Framework Core** - ORM with PostgreSQL provider
 - **Keycloak** - Identity and access management
@@ -68,7 +68,7 @@ Multiple IaC approaches will be explored:
 
 ### Prerequisites
 
-- .NET 9.0 SDK
+- .NET 11.0 SDK
 - Docker Desktop
 - kubectl
 - Azure CLI (for AKS deployment)
